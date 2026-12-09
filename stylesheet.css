@@ -307,6 +307,15 @@ span.highlight {
   color: #34503a;
 }
 
+/* Red version for the key rule of a section: put "{: .important}" on the line just after the "> ..." in Markdown (e.g. in
+   correction-td/td-7.md) */
+.page blockquote.important {
+  background: #fdecec;
+  border-left-color: #d64545;
+  color: #7a1f1f;
+  font-weight: 700;
+}
+
 .page blockquote > :first-child {
   margin-top: 0;
 }

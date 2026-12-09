@@ -15,3 +15,4 @@ parent: /teaching.html
 - **[Correction des TDs 3 & 4]({{ '/teaching/programming-databases/correction-td/td-3-4.html' | relative_url }})** : lire et copier une fable, fichiers, données sur le maïs (DIY et PRO), graphiques.
 - **[Correction du TD 5]({{ '/teaching/programming-databases/correction-td/td-5.html' | relative_url }})** : bases de données SQL (base `client_commande`), requêtes simples sur une table, requêtes avec jointures.
 - **[Correction du TD 6]({{ '/teaching/programming-databases/correction-td/td-6.html' | relative_url }})** : bases de données SQL (base `client_commande`), fonctions d'agrégation, sous-requêtes, regroupements (`GROUP BY`).
+- **[Correction du TD 7]({{ '/teaching/programming-databases/correction-td/td-7.html' | relative_url }})** : bientôt disponible.
