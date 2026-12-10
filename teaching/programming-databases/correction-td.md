@@ -20,3 +20,4 @@ parent: /teaching.html
   - **[Exercice 8]({{ '/teaching/programming-databases/correction-td/td-8.html' | relative_url }})** : base `gie_agricole`.
   - **[Exercice 9]({{ '/teaching/programming-databases/correction-td/td-8-exo-9.html' | relative_url }})** : base `client_commande` (version 2).
   - **[Exercice 10]({{ '/teaching/programming-databases/correction-td/td-8-exo-10.html' | relative_url }})** : base `starBoat`.
+- **[QCM d'entraînement Python]({{ '/teaching/programming-databases/correction-td/python_revisions.html' | relative_url }})** : 8 questions à faire sans ordinateur (types, opérateurs, priorités, évaluation paresseuse), avec les corrections.
