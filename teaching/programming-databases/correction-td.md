@@ -16,3 +16,7 @@ parent: /teaching.html
 - **[Correction du TD 5]({{ '/teaching/programming-databases/correction-td/td-5.html' | relative_url }})** : bases de données SQL (base `client_commande`), requêtes simples sur une table, requêtes avec jointures.
 - **[Correction du TD 6]({{ '/teaching/programming-databases/correction-td/td-6.html' | relative_url }})** : bases de données SQL (base `client_commande`), fonctions d'agrégation, sous-requêtes, regroupements (`GROUP BY`).
 - **[Correction du TD 7]({{ '/teaching/programming-databases/correction-td/td-7.html' | relative_url }})** : bientôt disponible.
+- **Correction du TD 8** : exercices de révision.
+  - **[Exercice 8]({{ '/teaching/programming-databases/correction-td/td-8.html' | relative_url }})** : base `gie_agricole`.
+  - **[Exercice 9]({{ '/teaching/programming-databases/correction-td/td-8-exo-9.html' | relative_url }})** : base `client_commande` (version 2).
+  - **[Exercice 10]({{ '/teaching/programming-databases/correction-td/td-8-exo-10.html' | relative_url }})** : base `starBoat`.

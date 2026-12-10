@@ -297,13 +297,21 @@ span.highlight {
   font-weight: 700;
 }
 
-/* "> ..." notes in Markdown pages (e.g. the "Attention :" remarks in correction-td/td-5.md): a soft green box with a darker
+/* "> ..." notes in Markdown pages (e.g. the "Attention :" remarks in correction-td/td-5.md): a soft grey box with a darker
    bar on its left */
 .page blockquote {
   margin: 0 0 24px 0;
   padding: 10px 16px;
+  background: #f2f3f5;
+  border-left: 4px solid #a3aab3;
+  color: #3d434a;
+}
+
+/* Green version for the "Pour aller plus loin" notes: put "{: .further}" on the line just after the "> ..." in Markdown
+   (e.g. in correction-td/td-8.md) */
+.page blockquote.further {
   background: #eef7ef;
-  border-left: 4px solid #8fc79a;
+  border-left-color: #8fc79a;
   color: #34503a;
 }
 
